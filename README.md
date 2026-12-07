@@ -4,7 +4,6 @@
 
 Personal portfolio of an AI engineer with 2+ years of experience building multi-agent systems, RAG pipelines, voice agents and production ML models.
 
-![Portfolio preview](assets/preview.png)
 
 ## What's inside
 
