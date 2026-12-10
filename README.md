@@ -1,4 +1,4 @@
-# Harshit Vashistha — Portfolio (v8)
+# Harshit Vashistha — Portfolio
 
 A single-page static site: plain HTML, CSS and a little JavaScript. There's no build step and nothing to install.
 
